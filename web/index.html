@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Votação/Presença</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-wrap">
+        <h1>Votação / Presença</h1>
+        <nav class="nav">
+          <select id="eventSelect" class="input"></select>
+          <button id="reload" class="button">Atualizar</button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <h2>Buscar participante</h2>
+        <div class="row">
+          <input id="query" class="input" placeholder="Nome ou código">
+          <button id="search" class="button">Buscar</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Lista do evento</h2>
+        <div id="roster" class="table"></div>
+      </section>
+
+      <section class="card">
+        <h2>Check-in rápido por código</h2>
+        <div class="row">
+          <input id="codigo" class="input" placeholder="Ex.: A001">
+          <button id="checkin" class="button">Marcar Presença</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">© 2025</div>
+    </footer>
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
